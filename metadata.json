@@ -1,0 +1,6 @@
+{
+  "name": "Lumina Orb",
+  "description": "An interactive WebGL shader orb with multiple behavioral modes, 10 distinct animated color styles, mouse controls, and live audio reactivity.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
